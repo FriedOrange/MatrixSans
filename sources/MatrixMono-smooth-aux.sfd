@@ -22,7 +22,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 1
 CreationTime: 1675081307
-ModificationTime: 1795850563
+ModificationTime: 1796188345
 OS2TypoAscent: 0
 OS2TypoAOffset: 1
 OS2TypoDescent: 0
@@ -44,8 +44,8 @@ NameList: AGL For New Fonts
 DisplaySize: -48
 AntiAlias: 1
 FitToEm: 1
-WinInfo: 3552 16 12
-BeginChars: 1114158 250
+WinInfo: 3568 16 12
+BeginChars: 1114159 256
 
 StartChar: quarterdot
 Encoding: 1114112 -1 0
@@ -9698,6 +9698,197 @@ SplineSet
  450 600 l 1
  550 600 l 1
  550 0 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni0E0D.less
+Encoding: 1114158 -1 250
+Width: 600
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+420 0 m 1
+ 180 0 l 1
+ 50 130 l 1
+ 50 270 l 1
+ 130 350 l 1
+ 50 430 l 1
+ 50 470 l 1
+ 180 600 l 1
+ 350 600 l 1
+ 350 100 l 1
+ 380 100 l 1
+ 450 170 l 1
+ 450 600 l 1
+ 550 600 l 1
+ 550 130 l 1
+ 420 0 l 1
+250 100 m 1
+ 250 300 l 1
+ 220 300 l 1
+ 150 230 l 1
+ 150 170 l 1
+ 220 100 l 1
+ 250 100 l 1
+220 500 m 1
+ 170 450 l 1
+ 220 400 l 1
+ 250 400 l 1
+ 250 500 l 1
+ 220 500 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni0E0C
+Encoding: 3596 3596 251
+Width: 600
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+470 0 m 5
+ 430 0 l 5
+ 350 80 l 5
+ 350 80 l 5
+ 350 0 l 5
+ 180 0 l 1
+ 50 130 l 1
+ 50 270 l 1
+ 130 350 l 1
+ 50 430 l 1
+ 50 470 l 1
+ 180 600 l 1
+ 350 600 l 5
+ 350 220 l 5
+ 450 120 l 5
+ 450 600 l 5
+ 550 600 l 5
+ 550 80 l 5
+ 470 0 l 5
+250 100 m 1
+ 250 300 l 1
+ 220 300 l 1
+ 150 230 l 1
+ 150 170 l 1
+ 220 100 l 1
+ 250 100 l 1
+220 500 m 1
+ 170 450 l 1
+ 220 400 l 1
+ 250 400 l 1
+ 250 500 l 1
+ 220 500 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni0E31
+Encoding: 3633 3633 252
+Width: 600
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+550 600 m 1
+ 250 600 l 1
+ 250 800 l 1
+ 350 800 l 1
+ 350 700 l 1
+ 550 700 l 1
+ 550 600 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni0E0D
+Encoding: 3597 3597 253
+Width: 600
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+Refer: 250 -1 N 1 0 0 1 0 0 2
+Refer: 252 3633 N 1 0 0 1 0 -900 2
+EndChar
+
+StartChar: uni0E13
+Encoding: 3603 3603 254
+Width: 600
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+550 0 m 1
+ 450 0 l 1
+ 450 80 l 1
+ 370 0 l 1
+ 330 0 l 1
+ 275 55 l 1
+ 220 0 l 1
+ 180 0 l 1
+ 50 130 l 1
+ 50 270 l 1
+ 130 350 l 1
+ 50 430 l 1
+ 50 470 l 1
+ 180 600 l 1
+ 350 600 l 1
+ 350 120 l 1
+ 450 220 l 1
+ 450 600 l 1
+ 550 600 l 1
+ 550 0 l 1
+250 170 m 1
+ 250 300 l 1
+ 220 300 l 1
+ 150 230 l 1
+ 150 170 l 1
+ 200 120 l 1
+ 250 170 l 1
+220 500 m 1
+ 170 450 l 1
+ 220 400 l 1
+ 250 400 l 1
+ 250 500 l 1
+ 220 500 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni0E12
+Encoding: 3602 3602 255
+Width: 600
+VWidth: 0
+Flags: HWO
+LayerCount: 2
+Fore
+SplineSet
+180 0 m 1
+ 50 130 l 1
+ 50 600 l 1
+ 150 600 l 1
+ 150 500 l 1
+ 250 500 l 1
+ 250 600 l 1
+ 350 600 l 1
+ 350 220 l 1
+ 450 120 l 1
+ 450 600 l 1
+ 550 600 l 1
+ 550 80 l 1
+ 470 0 l 1
+ 430 0 l 1
+ 350 80 l 1
+ 350 80 l 1
+ 350 0 l 1
+ 180 0 l 1
+250 100 m 1
+ 250 400 l 1
+ 150 400 l 1
+ 150 170 l 1
+ 220 100 l 1
+ 250 100 l 1
 EndSplineSet
 EndChar
 EndChars
