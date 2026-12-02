@@ -22,7 +22,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 1
 CreationTime: 1675081307
-ModificationTime: 1796197305
+ModificationTime: 1796197924
 OS2TypoAscent: 0
 OS2TypoAOffset: 1
 OS2TypoDescent: 0
@@ -9859,18 +9859,27 @@ StartChar: uni0E12
 Encoding: 3602 3602 255
 Width: 600
 VWidth: 0
-Flags: HW
+Flags: HWO
 LayerCount: 2
 Fore
 SplineSet
+250 70 m 1
+ 250 470 l 1
+ 220 440 l 1
+ 180 440 l 1
+ 150 470 l 1
+ 150 170 l 1
+ 220 100 l 1
+ 250 70 l 1
 180 0 m 1
  50 130 l 1
- 50 600 l 1
- 150 600 l 1
- 150 500 l 1
- 250 500 l 1
- 250 600 l 1
- 350 600 l 1
+ 50 550 l 1
+ 100 600 l 1
+ 140 600 l 1
+ 200 540 l 1
+ 260 600 l 1
+ 300 600 l 1
+ 350 550 l 1
  350 220 l 1
  450 120 l 1
  450 600 l 1
@@ -9879,15 +9888,8 @@ SplineSet
  470 0 l 1
  430 0 l 1
  350 80 l 1
- 350 80 l 1
  350 0 l 1
  180 0 l 1
-250 100 m 1
- 250 400 l 1
- 150 400 l 1
- 150 170 l 1
- 220 100 l 1
- 250 100 l 1
 EndSplineSet
 EndChar
 EndChars
