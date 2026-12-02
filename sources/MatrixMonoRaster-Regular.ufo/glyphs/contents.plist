@@ -2134,8 +2134,6 @@
     <string>one.glif</string>
     <key>one.sc</key>
     <string>one.sc.glif</string>
-    <key>one.tnum</key>
-    <string>one.tnum.glif</string>
     <key>onedotenleader</key>
     <string>onedotenleader.glif</string>
     <key>oneeighth</key>
@@ -3466,8 +3464,6 @@
     <string>uni0E_56.glif</string>
     <key>uni0E57</key>
     <string>uni0E_57.glif</string>
-    <key>uni0E57.tnum</key>
-    <string>uni0E_57.tnum.glif</string>
     <key>uni0E58</key>
     <string>uni0E_58.glif</string>
     <key>uni0E59</key>

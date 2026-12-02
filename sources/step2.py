@@ -429,6 +429,8 @@ def make_mono(mono_source, main_source):
 			processed.add(glyph_name)
 
 	for glyph in proportional_font:
+		if glyph.endswith(".tnum"):
+			continue
 		proportional_font[glyph].width = proportional_font[glyph].width
 		merge_glyph(glyph)
 
