@@ -75,6 +75,10 @@ https://scripts.sil.org/OFL
 
 ## Changelog
 
+#### 14 December 2026 - Version 1.820
+
+- Now supports Thai script
+
 #### 21 November 2026 - Version 1.811
 
 - Kerned letter combinations: K + t, E + t etc. and Cyrillic ү + л etc.
